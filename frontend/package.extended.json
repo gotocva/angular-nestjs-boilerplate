@@ -1,0 +1,238 @@
+{
+  "name": "desk-frontend",
+  "version": "2.0.0",
+  "description": "Sparkout Desk Frontend - ClickUp-style Project Management System",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --host 0.0.0.0 --port 4200 --o",
+    "start:prod": "ng serve --configuration production",
+    "build": "ng build",
+    "build:prod": "ng build --configuration production",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "test:ci": "ng test --no-watch --no-progress --browsers=ChromeHeadless",
+    "e2e": "cypress run",
+    "e2e:open": "cypress open",
+    "lint": "ng lint",
+    "analyze": "ng build --stats-json && npx webpack-bundle-analyzer dist/desk-frontend/stats.json"
+  },
+  "prettier": {
+    "printWidth": 100,
+    "singleQuote": true,
+    "overrides": [
+      {
+        "files": "*.html",
+        "options": {
+          "parser": "angular"
+        }
+      }
+    ]
+  },
+  "private": true,
+  "packageManager": "npm@11.6.2",
+  "dependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/compiler": "^21.0.0",
+    "@angular/core": "^21.0.0",
+    "@angular/forms": "^21.0.0",
+    "@angular/platform-browser": "^21.0.0",
+    "@angular/router": "^21.0.0",
+    "@types/uuid": "^10.0.0",
+    "nilaui": "^0.0.13",
+    "rxjs": "~7.8.0",
+    "socket.io-client": "^4.8.3",
+    "tslib": "^2.3.0",
+    "uuid": "^13.0.0",
+
+    "@angular/cdk": "^21.0.0",
+    "@angular/material": "^21.0.0",
+    "@angular/animations": "^21.0.0",
+
+    "@ng-icons/core": "^27.0.0",
+    "@ng-icons/heroicons": "^27.0.0",
+    "@ng-icons/feather-icons": "^27.0.0",
+    "@ng-icons/lucide": "^27.0.0",
+    "@ng-icons/tabler-icons": "^27.0.0",
+
+    "sortablejs": "^1.15.2",
+    "ngx-sortablejs": "^18.0.0",
+    "@hello-pangea/dnd": "^16.5.0",
+
+    "chart.js": "^4.4.1",
+    "ng2-charts": "^5.0.0",
+    "d3": "^7.8.5",
+    "@swimlane/ngx-charts": "^21.0.0",
+    "ngx-echarts": "^17.1.0",
+    "echarts": "^5.5.0",
+    "apexcharts": "^3.46.0",
+    "ng-apexcharts": "^1.10.0",
+
+    "@bryntum/gantt": "^5.6.0",
+    "@bryntum/gantt-angular": "^5.6.0",
+    "frappe-gantt": "^0.6.1",
+
+    "@fullcalendar/angular": "^6.1.10",
+    "@fullcalendar/core": "^6.1.10",
+    "@fullcalendar/daygrid": "^6.1.10",
+    "@fullcalendar/timegrid": "^6.1.10",
+    "@fullcalendar/interaction": "^6.1.10",
+    "@fullcalendar/list": "^6.1.10",
+    "angular-calendar": "^0.31.0",
+    "date-fns": "^3.3.1",
+
+    "@tiptap/core": "^2.2.3",
+    "@tiptap/pm": "^2.2.3",
+    "@tiptap/starter-kit": "^2.2.3",
+    "@tiptap/extension-collaboration": "^2.2.3",
+    "@tiptap/extension-collaboration-cursor": "^2.2.3",
+    "@tiptap/extension-mention": "^2.2.3",
+    "@tiptap/extension-task-list": "^2.2.3",
+    "@tiptap/extension-task-item": "^2.2.3",
+    "@tiptap/extension-placeholder": "^2.2.3",
+    "@tiptap/extension-link": "^2.2.3",
+    "@tiptap/extension-image": "^2.2.3",
+    "@tiptap/extension-table": "^2.2.3",
+    "@tiptap/extension-table-row": "^2.2.3",
+    "@tiptap/extension-table-cell": "^2.2.3",
+    "@tiptap/extension-table-header": "^2.2.3",
+    "@tiptap/extension-code-block-lowlight": "^2.2.3",
+    "@tiptap/extension-highlight": "^2.2.3",
+    "@tiptap/extension-text-align": "^2.2.3",
+    "@tiptap/extension-underline": "^2.2.3",
+    "@tiptap/extension-subscript": "^2.2.3",
+    "@tiptap/extension-superscript": "^2.2.3",
+    "lowlight": "^3.1.0",
+    "ngx-tiptap": "^9.0.0",
+
+    "ngx-markdown": "^18.0.0",
+    "marked": "^12.0.0",
+    "highlight.js": "^11.9.0",
+    "prismjs": "^1.29.0",
+
+    "fabric": "^6.0.0",
+    "konva": "^9.3.0",
+    "@excalidraw/excalidraw": "^0.17.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "rough-notation": "^0.5.1",
+
+    "ngx-file-drop": "^16.0.0",
+    "ng2-pdf-viewer": "^10.0.0",
+    "ngx-image-cropper": "^8.0.0",
+    "ngx-doc-viewer": "^15.0.0",
+    "filepond": "^4.30.6",
+    "ngx-filepond": "^7.0.2",
+
+    "ngx-daterangepicker-material": "^6.0.0",
+    "@angular/material-moment-adapter": "^21.0.0",
+    "moment": "^2.30.1",
+    "luxon": "^3.4.4",
+    "@types/luxon": "^3.4.2",
+    "ngx-material-timepicker": "^13.1.0",
+
+    "ngx-mask": "^17.0.0",
+    "ngx-color-picker": "^15.0.0",
+    "@ctrl/ngx-emoji-mart": "^9.2.0",
+
+    "ag-grid-angular": "^31.0.0",
+    "ag-grid-community": "^31.0.0",
+    "ag-grid-enterprise": "^31.0.0",
+
+    "@angular/cdk-experimental": "^21.0.0",
+    "ngx-virtual-scroller": "^4.0.3",
+
+    "hotkeys-js": "^3.13.7",
+    "@ngneat/hotkeys": "^3.0.2",
+    "mousetrap": "^1.6.5",
+
+    "ngx-toastr": "^18.0.0",
+    "sweetalert2": "^11.10.5",
+    "@ngneat/hot-toast": "^5.0.0",
+
+    "yjs": "^13.6.10",
+    "y-websocket": "^1.5.0",
+    "lib0": "^0.2.87",
+
+    "lodash-es": "^4.17.21",
+    "@types/lodash-es": "^4.17.12",
+    "nanoid": "^5.0.4",
+    "immer": "^10.0.3",
+    "clsx": "^2.1.0",
+    "colord": "^2.9.3",
+
+    "@ngrx/store": "^17.1.0",
+    "@ngrx/effects": "^17.1.0",
+    "@ngrx/entity": "^17.1.0",
+    "@ngrx/component-store": "^17.1.0",
+    "@ngrx/signals": "^17.1.0",
+
+    "@angular/service-worker": "^21.0.0",
+
+    "ngx-joyride": "^3.0.0",
+    "intro.js": "^7.2.0",
+    "driver.js": "^1.3.1",
+
+    "gsap": "^3.12.5",
+    "motion": "^10.17.0",
+
+    "jsmind": "^0.8.5",
+    "gojs": "^3.0.2",
+
+    "ngx-google-analytics": "^14.0.0",
+    "@segment/analytics-next": "^1.63.0",
+
+    "ngx-skeleton-loader": "^9.0.0",
+    "@ngneat/overview": "^6.0.0",
+    "ngx-infinite-scroll": "^17.0.0",
+    "ngx-avatar": "^6.0.0",
+    "ngx-dropzone": "^4.0.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.0.2",
+    "@angular/cli": "^21.0.2",
+    "@angular/compiler-cli": "^21.0.0",
+    "@tailwindcss/postcss": "^4.1.12",
+    "@tailwindcss/forms": "^0.5.7",
+    "@tailwindcss/typography": "^0.5.10",
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/container-queries": "^0.1.1",
+    "jsdom": "^27.1.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.12",
+    "autoprefixer": "^10.4.17",
+    "typescript": "~5.9.2",
+    "vitest": "^4.0.8",
+
+    "cypress": "^13.6.4",
+    "@cypress/angular": "^2.0.0",
+    "cypress-real-events": "^1.11.0",
+    "@testing-library/angular": "^15.0.0",
+    "@testing-library/jest-dom": "^6.4.2",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.12",
+    "jest-preset-angular": "^14.0.3",
+
+    "@types/sortablejs": "^1.15.7",
+    "@types/d3": "^7.4.3",
+    "@types/uuid": "^10.0.0",
+    "@types/marked": "^6.0.0",
+    "@types/prismjs": "^1.26.3",
+    "@types/mousetrap": "^1.6.15",
+    "@types/fabric": "^5.3.7",
+    "@types/intro.js": "^5.1.5",
+
+    "webpack-bundle-analyzer": "^4.10.1",
+    "source-map-explorer": "^2.5.3",
+    "@angular-devkit/build-angular": "^21.0.0",
+
+    "@angular-eslint/eslint-plugin": "^17.2.1",
+    "@angular-eslint/eslint-plugin-template": "^17.2.1",
+    "@angular-eslint/template-parser": "^17.2.1",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
