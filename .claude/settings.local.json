@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /Users/sivabharathy/Desktop/hms/frontend/*.json /Users/sivabharathy/Desktop/hms/frontend/*.ts /Users/sivabharathy/Desktop/hms/frontend/*.css)",
+      "Bash(npx nest build)",
+      "Bash(npx ng build)"
+    ]
+  }
+}
